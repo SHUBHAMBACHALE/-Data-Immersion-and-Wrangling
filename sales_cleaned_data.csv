@@ -1,0 +1,6 @@
+order_id,customer_id,customer_name,gender,date_of_birth,order_date,product,category,quantity,price,revenue,city,customer_age
+1,101,Amit Sharma,MALE,1998-05-12,2024-01-15,Laptop,Electronics,1,50000,50000,Pune,28.0
+2,102,Priya Patel,FEMALE,1995-08-20,2024-02-20,Mobile,Electronics,2,20000,40000,Mumbai,31.0
+3,103,Rahul Singh,MALE,2000-03-10,2024-02-25,Headphones,Accessories,3,2000,6000,Delhi,26.0
+4,101,Amit Sharma,MALE,1998-05-12,2024-01-15,Laptop,Electronics,1,50000,50000,Pune,28.0
+5,104,Neha Verma,FEMALE,,2024-03-10,Tablet,Electronics,1,30000,30000,Bangalore,
